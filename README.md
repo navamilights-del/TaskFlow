@@ -207,3 +207,6 @@ Developed as a full-stack MERN stack project
 ![In Progress Tasks](screenshots/status-in-progress.png)
 
 ![Completed Tasks](screenshots/status-completed.png)
+
+### Description Length Validation
+![1000 Character Description](screenshots/description-1000-characters.png)
