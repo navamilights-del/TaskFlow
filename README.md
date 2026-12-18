@@ -50,22 +50,16 @@ TaskFlow follows a client-server architecture.
 TaskFlow/
 ├── client/
 │   └── src/
-│       ├── App.jsx
-│       ├── App.css
-│       ├── index.css
-│       └── main.jsx
 ├── server/
 │   ├── config/
-│   │   └── db.js
 │   ├── models/
-│   │   └── Task.js
 │   ├── controllers/
-│   │   └── taskController.js
 │   ├── routes/
-│   │   └── taskRoutes.js
-│   ├── server.js
-│   └── .env.example
-└── .gitignore
+│   ├── .env.example
+│   └── server.js
+├── screenshots/
+├── .gitignore
+└── README.md
 ```
 
 ## Setup and Installation
@@ -92,7 +86,7 @@ npm install
 
 ### 3. Configure environment variables
 
-Create a `.env` file inside the `server` folder:
+Copy the `.env.example` file inside the `server` folder and rename the copy to `.env`.
 
 ```env
 MONGO_URI=your_mongodb_connection_string
@@ -188,4 +182,28 @@ Backend validation was also checked using model and mocked controller tests.
 
 ## Author
 
-Developed as a full-stack MERN stack project.
+Developed as a full-stack MERN stack project
+
+## Screenshots
+
+### Dashboard
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+![All Tasks](screenshots/dashboard-all-tasks.png)
+
+### Add and Edit Tasks
+![Add Task](screenshots/add-task.png)
+
+![Edit Task](screenshots/edit-task.png)
+
+### Form Validation
+![Missing Title Validation](screenshots/validation-missing-title.png)
+
+![Missing Due Date Validation](screenshots/validation-missing-date.png)
+
+### Task Status
+![Pending Tasks](screenshots/status-pending.png)
+
+![In Progress Tasks](screenshots/status-in-progress.png)
+
+![Completed Tasks](screenshots/status-completed.png)
