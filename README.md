@@ -104,7 +104,7 @@ Replace the placeholder with your MongoDB connection string. Do not upload your 
 ### 4. Start the backend
 
 ```bash
-node server.js
+npm run dev
 ```
 
 ### 5. Install frontend dependencies
